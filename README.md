@@ -59,6 +59,7 @@
 | ------- |
 | [0400-nth-digit](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0507-perfect-number](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0507-perfect-number) |
 | [1025-divisor-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1025-divisor-game) |
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3345-smallest-divisible-digit-product-i) |
