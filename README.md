@@ -61,6 +61,7 @@
 | [0400-nth-digit](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 | [1025-divisor-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1025-divisor-game) |
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -89,6 +90,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0832-flipping-an-image) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 ## Matrix
@@ -188,4 +190,12 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0141-linked-list-cycle) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
