@@ -57,6 +57,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0507-perfect-number) |
@@ -75,6 +76,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
