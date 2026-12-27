@@ -65,6 +65,7 @@
 | [3360-stone-removal-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -101,6 +102,7 @@
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -130,6 +132,7 @@
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3894-traffic-signal-color) |
 | [4006-count-valid-prefixes](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/4006-count-valid-prefixes) |
 ## Greedy
 |  |
