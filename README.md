@@ -119,6 +119,7 @@
 | ------- |
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
 | [3467-transform-array-by-parity](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3467-transform-array-by-parity) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [4006-count-valid-prefixes](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/4006-count-valid-prefixes) |
 ## String
 |  |
@@ -137,6 +138,7 @@
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3894-traffic-signal-color](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3894-traffic-signal-color) |
 | [4006-count-valid-prefixes](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/4006-count-valid-prefixes) |
 ## Greedy
@@ -166,6 +168,7 @@
 | [1544-make-the-string-great](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1544-make-the-string-great) |
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
