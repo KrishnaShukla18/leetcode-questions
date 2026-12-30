@@ -10,6 +10,7 @@
 | [1051-height-checker](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1672-richest-customer-wealth](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
 | [1816-truncate-sentence](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1816-truncate-sentence) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0832-flipping-an-image) |
+| [1672-richest-customer-wealth](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
 | ------- |
