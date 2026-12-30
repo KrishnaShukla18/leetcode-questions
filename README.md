@@ -61,6 +61,7 @@
 | ------- |
 | [0319-bulb-switcher](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0400-nth-digit) |
+| [0412-fizz-buzz](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0507-perfect-number) |
 | [0672-bulb-switcher-ii](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
@@ -102,6 +103,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0832-flipping-an-image) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
@@ -127,6 +129,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0020-valid-parentheses) |
+| [0412-fizz-buzz](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0771-jewels-and-stones) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
