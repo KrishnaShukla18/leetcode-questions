@@ -14,6 +14,7 @@
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
 | [1816-truncate-sentence](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1816-truncate-sentence) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2399-check-distances-between-same-letters](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2399-check-distances-between-same-letters) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3364-minimum-positive-sum-subarray) |
@@ -121,6 +122,7 @@
 | [0771-jewels-and-stones](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [2399-check-distances-between-same-letters](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2399-check-distances-between-same-letters) |
 ## Counting
 |  |
 | ------- |
@@ -145,6 +147,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2278-percentage-of-letter-in-string) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [2399-check-distances-between-same-letters](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2399-check-distances-between-same-letters) |
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
