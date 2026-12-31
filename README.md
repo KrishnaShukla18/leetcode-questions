@@ -218,4 +218,8 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
