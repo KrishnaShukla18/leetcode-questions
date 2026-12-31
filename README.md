@@ -6,6 +6,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0682-baseball-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0682-baseball-game) |
+| [0821-shortest-distance-to-a-character](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0832-flipping-an-image) |
 | [1051-height-checker](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0141-linked-list-cycle) |
+| [0821-shortest-distance-to-a-character](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -136,6 +138,7 @@
 | [0020-valid-parentheses](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0020-valid-parentheses) |
 | [0412-fizz-buzz](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0771-jewels-and-stones) |
+| [0821-shortest-distance-to-a-character](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0821-shortest-distance-to-a-character) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1544-make-the-string-great](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1544-make-the-string-great) |
