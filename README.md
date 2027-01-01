@@ -35,6 +35,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0278-first-bad-version) |
 | [0400-nth-digit](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0400-nth-digit) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
@@ -222,4 +223,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
