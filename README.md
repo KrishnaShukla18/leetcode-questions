@@ -124,6 +124,7 @@
 | [0141-linked-list-cycle](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0141-linked-list-cycle) |
 | [0771-jewels-and-stones](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2399-check-distances-between-same-letters](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2399-check-distances-between-same-letters) |
 ## Counting
@@ -144,6 +145,7 @@
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1544-make-the-string-great](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1544-make-the-string-great) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1796-second-largest-digit-in-a-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1816-truncate-sentence](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1816-truncate-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1957-delete-characters-to-make-fancy-string) |
